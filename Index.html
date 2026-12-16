@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Resume and Interview Helper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>AI Resume and Interview Helper</h1>
+  <p>Paste your resume and a job description to prepare for the role. Leave out your phone number and address.</p>
+  <label for="key">Gemini API key</label>
+  <input id="key" type="password" autocomplete="off" placeholder="Paste your key (it is not saved)">
+  <label for="resume">Your resume</label>
+  <textarea id="resume" rows="8" placeholder="Education, skills, projects"></textarea>
+  <label for="job">Job description</label>
+  <textarea id="job" rows="6" placeholder="Paste the job post or type the role"></textarea>
+  <div class="actions">
+    <button data-mode="review">Check match</button>
+    <button data-mode="improve">Improve resume</button>
+    <button data-mode="questions">Interview questions</button>
+    <button data-mode="letter">Cover letter</button>
+  </div>
+  <div id="out" role="status" aria-live="polite">Your result will appear here.</div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
